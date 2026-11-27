@@ -20,14 +20,26 @@ interface Experience {
 
 const experiences: Experience[] = [
     {
-        title: "Software Engineer II",
+        title: "Software Development Engineer III",
         company: "Amagi",
         websiteLink: "https://www.amagi.com/",
         location: "Bengaluru, Karnataka",
-        period: "November 2025 - Present",
+        period: "October 2026 - Present",
         achievements: [
-            "Building the UI for Amagi CLOUDPORT, the flagship product.",
-            "Collaborating with UX and Backend teams to design and deliver new features."
+            "Leading and delivering end-to-end features across teams in collaboration with UX and Backend.",
+            "Contributing to design and architecture discussions and technical decisions for new features.",
+        ],
+    },
+    {
+        title: "Software Development Engineer II",
+        company: "Amagi",
+        websiteLink: "https://www.amagi.com/",
+        location: "Bengaluru, Karnataka",
+        period: "November 2025 - September 2026",
+        achievements: [
+            "Building the UI and Backend-for-Frontend (BFF) layer for Amagi CLOUDPORT, the flagship product.",
+            "Collaborating with UX and Backend teams to design and deliver new features.",
+            "Investigating and resolving critical customer production issues to maintain platform stability.",
         ],
     },
     {
@@ -198,13 +210,13 @@ const WorkExperience = () => {
                                         pl: isMobile
                                             ? 0
                                             : index % 2 === 0
-                                            ? 0
-                                            : 4,
+                                              ? 0
+                                              : 4,
                                         ml: isMobile
                                             ? 0
                                             : index % 2 === 0
-                                            ? 0
-                                            : "auto",
+                                              ? 0
+                                              : "auto",
                                         width: isMobile ? "100%" : "50%",
                                     }}
                                 >
@@ -242,7 +254,7 @@ const WorkExperience = () => {
                                             onClick={() => {
                                                 window.open(
                                                     experience.websiteLink,
-                                                    "_blank"
+                                                    "_blank",
                                                 );
                                             }}
                                         >
@@ -271,7 +283,7 @@ const WorkExperience = () => {
                                                     >
                                                         {achievement}
                                                     </Typography>
-                                                )
+                                                ),
                                             )}
                                         </Box>
                                     </Paper>

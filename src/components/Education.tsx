@@ -19,8 +19,8 @@ const educationData: Education[] = [
         degree: "Master of Technology - MTech, Computer Software Engineering",
         institution: "Birla Institute of Technology and Science, Pilani",
         location: "Pilani, Rajasthan",
-        period: "Jul 2024 - May 2026",
-        grade: "CGPA: 9.28/10",
+        period: "Jul 2024 - Aug 2026",
+        grade: "CGPA: 9.3/10",
     },
     {
         degree: "Bachelor of Engineering - BE, Computer Science Engineering",

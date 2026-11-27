@@ -5,6 +5,7 @@ import { useMemo } from "react";
 import { BrowserRouter as Router } from "react-router-dom";
 import Certifications from "./components/Certifications";
 import Education from "./components/Education";
+// import Extensions from "./components/Extensions";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
@@ -49,6 +50,7 @@ function App() {
                         <WorkExperience />
                         <Education />
                         <Projects />
+                        {/* <Extensions /> */}
                         <Certifications />
                     </Box>
                     <Footer />

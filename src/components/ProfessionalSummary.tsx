@@ -2,7 +2,22 @@ import { Box, Container, Paper, Typography } from "@mui/material";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 
+const CAREER_START_DATE = new Date(2022, 6, 1); // July 2022
+
+const getYearsOfExperience = (startDate: Date, now = new Date()): number => {
+    let years = now.getFullYear() - startDate.getFullYear();
+    const monthDiff = now.getMonth() - startDate.getMonth();
+    if (
+        monthDiff < 0 ||
+        (monthDiff === 0 && now.getDate() < startDate.getDate())
+    ) {
+        years -= 1;
+    }
+    return Math.max(0, years);
+};
+
 const ProfessionalSummary = () => {
+    const yearsOfExperience = getYearsOfExperience(CAREER_START_DATE);
     const [ref, inView] = useInView({
         triggerOnce: false,
         threshold: 0.2,
@@ -92,11 +107,12 @@ const ProfessionalSummary = () => {
                                 mb: 3,
                             }}
                         >
-                            Software Engineer/Developer with 3+ years developing
+                            Software Development Engineer III with{" "}
+                            {yearsOfExperience}+ years of experience building
                             scalable enterprise applications and cloud
                             technologies. Demonstrated expertise in delivering
-                            high-impact solutions and leading cross-functional
-                            teams in Agile environments.
+                            end-to-end, high-impact solutions and collaborating
+                            across cross-functional teams in Agile environments.
                         </Typography>
 
                         <Typography
@@ -108,10 +124,12 @@ const ProfessionalSummary = () => {
                                 mb: 3,
                             }}
                         >
-                            Currently at Amagi, I build the UI for CLOUDPORT—the
-                            flagship product—and collaborate with UX and Backend
-                            teams to design and deliver new features. Previously
-                            at Betsol, I led development of a unified
+                            Currently as an SDE III at Amagi, I lead end-to-end
+                            feature delivery for CLOUDPORT-the flagship
+                            product-building its UI and Backend-for-Frontend
+                            (BFF) layer while contributing to architecture and
+                            technical design discussions across teams.
+                            Previously at Betsol, I led development of a unified
                             telecommunications platform managing 100,000+
                             Toll-Free Numbers and 500,000+ DIDs, engineered
                             automated provisioning workflows, and implemented
@@ -128,11 +146,12 @@ const ProfessionalSummary = () => {
                             }}
                         >
                             I'm passionate about creating efficient, scalable
-                            solutions and continuously expanding my technical
-                            expertise. Currently pursuing my Master's in
-                            Software Engineering at BITS Pilani, I'm always
-                            eager to tackle new challenges and contribute to
-                            innovative projects.
+                            solutions and developer tooling-including API
+                            Compass, an open-source IDE extension published on
+                            the VS Code Marketplace and Open VSX (Cursor).
+                            Having completed my Master's in Software Engineering
+                            at BITS Pilani, I'm always eager to tackle complex
+                            challenges and contribute to impactful projects.
                         </Typography>
                     </Paper>
                 </motion.div>

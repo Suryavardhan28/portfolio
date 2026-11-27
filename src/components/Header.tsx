@@ -20,6 +20,7 @@ const pages = [
     "Experience",
     "Skills",
     "Projects",
+    // "Extensions",
     "Education",
     "Certifications",
 ];

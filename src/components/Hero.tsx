@@ -18,7 +18,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useState } from "react";
 
 const roles = [
-    "Software Engineer",
+    "Software Development Engineer",
     "Full Stack Developer",
     "Frontend Specialist",
     "Cloud Solutions Developer",
@@ -130,7 +130,11 @@ const Hero = () => {
                         <motion.div variants={itemVariants}>
                             <Box
                                 sx={{
-                                    height: { xs: "5rem", sm: "3.5rem" },
+                                    height: {
+                                        xs: "5.5rem",
+                                        sm: "4.5rem",
+                                        md: "4rem",
+                                    },
                                     position: "relative",
                                     mb: 2,
                                 }}

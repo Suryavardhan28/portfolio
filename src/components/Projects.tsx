@@ -1,3 +1,4 @@
+import ExtensionIcon from "@mui/icons-material/Extension";
 import GitHubIcon from "@mui/icons-material/GitHub";
 import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
 import KeyboardArrowUpIcon from "@mui/icons-material/KeyboardArrowUp";
@@ -22,6 +23,27 @@ interface Project {
     githubLink: string;
     demoLink?: string;
 }
+
+const featuredExtension = {
+    name: "API Compass",
+    identifier: "surya-v.apicompass",
+    tagline: "Automated API Route Visualizer for VS Code & Cursor",
+    description:
+        "An open-source IDE extension that automatically discovers, visualizes, and helps developers navigate REST API endpoints across multi-framework codebases directly inside the editor.",
+    frameworks: ["Express", "NestJS", "FastAPI", "Flask", "Django", "Go / Gin"],
+    badges: [
+        "Published IDE Extension",
+        "VS Code Marketplace",
+        "Open VSX (Cursor)",
+        "MIT License",
+    ],
+    githubLink: "https://github.com/Suryavardhan28/apicompass",
+    readmeLink:
+        "https://github.com/Suryavardhan28/apicompass/blob/main/README.md",
+    vscodeLink:
+        "https://marketplace.visualstudio.com/items?itemName=surya-v.apicompass",
+    openVsxLink: "https://open-vsx.org/extension/surya-v/apicompass",
+};
 
 const projects: Project[] = [
     {
@@ -163,6 +185,187 @@ const Projects = () => {
                         Featured Projects
                     </Typography>
 
+                    {/* Published IDE Extension Spotlight */}
+                    <motion.div variants={itemVariants}>
+                        <Paper
+                            elevation={0}
+                            sx={{
+                                p: { xs: 3, md: 4 },
+                                mb: 5,
+                                bgcolor: "background.paper",
+                                borderRadius: 4,
+                                border: "1px solid",
+                                borderColor: "divider",
+                                backdropFilter: "blur(8px)",
+                                transition:
+                                    "transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out",
+                                "&:hover": {
+                                    transform: "translateY(-4px)",
+                                    boxShadow: (theme) => theme.shadows[4],
+                                },
+                            }}
+                        >
+                            <Stack
+                                direction={{ xs: "column", md: "row" }}
+                                justifyContent="space-between"
+                                alignItems={{ xs: "flex-start", md: "center" }}
+                                spacing={2}
+                                sx={{ mb: 2 }}
+                            >
+                                <Box>
+                                    <Stack
+                                        direction="row"
+                                        alignItems="center"
+                                        spacing={1.5}
+                                        sx={{ mb: 0.5 }}
+                                    >
+                                        <ExtensionIcon color="primary" />
+                                        <Typography
+                                            variant="h4"
+                                            color="primary.main"
+                                            sx={{ fontWeight: 600 }}
+                                        >
+                                            {featuredExtension.name}
+                                        </Typography>
+                                    </Stack>
+                                    <Typography
+                                        variant="subtitle1"
+                                        color="text.secondary"
+                                    >
+                                        {featuredExtension.tagline} •{" "}
+                                        <Box
+                                            component="span"
+                                            sx={{
+                                                fontFamily: "monospace",
+                                                fontSize: "0.9em",
+                                            }}
+                                        >
+                                            {featuredExtension.identifier}
+                                        </Box>
+                                    </Typography>
+                                </Box>
+
+                                <Stack
+                                    direction="row"
+                                    spacing={1}
+                                    useFlexGap
+                                    flexWrap="wrap"
+                                >
+                                    {featuredExtension.badges.map((badge) => (
+                                        <Chip
+                                            key={badge}
+                                            label={badge}
+                                            size="small"
+                                            color="primary"
+                                            variant="outlined"
+                                            sx={{ borderRadius: "16px" }}
+                                        />
+                                    ))}
+                                </Stack>
+                            </Stack>
+
+                            <Typography
+                                variant="body1"
+                                color="text.primary"
+                                sx={{
+                                    fontSize: "1.05rem",
+                                    lineHeight: 1.8,
+                                    mb: 3,
+                                }}
+                            >
+                                {featuredExtension.description}
+                            </Typography>
+
+                            <Stack
+                                direction="row"
+                                spacing={1}
+                                useFlexGap
+                                flexWrap="wrap"
+                                alignItems="center"
+                                sx={{ mb: 3 }}
+                            >
+                                <Typography
+                                    variant="body2"
+                                    color="text.secondary"
+                                    sx={{ fontWeight: 600, mr: 0.5 }}
+                                >
+                                    Frameworks:
+                                </Typography>
+                                {featuredExtension.frameworks.map(
+                                    (framework) => (
+                                        <Chip
+                                            key={framework}
+                                            label={framework}
+                                            size="small"
+                                            sx={{
+                                                bgcolor: "background.default",
+                                                color: "text.primary",
+                                                borderRadius: "16px",
+                                                border: "1px solid",
+                                                borderColor: "divider",
+                                            }}
+                                        />
+                                    ),
+                                )}
+                            </Stack>
+
+                            <Stack
+                                direction={{ xs: "column", sm: "row" }}
+                                spacing={1.5}
+                                useFlexGap
+                                flexWrap="wrap"
+                            >
+                                <Button
+                                    variant="contained"
+                                    color="primary"
+                                    startIcon={<ExtensionIcon />}
+                                    href={featuredExtension.vscodeLink}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    sx={{
+                                        borderRadius: "8px",
+                                        "&:hover": {
+                                            backgroundColor: "inherit",
+                                            opacity: 0.9,
+                                            color: "white",
+                                        },
+                                    }}
+                                >
+                                    VS Code Marketplace
+                                </Button>
+                                <Button
+                                    variant="contained"
+                                    color="primary"
+                                    startIcon={<ExtensionIcon />}
+                                    href={featuredExtension.openVsxLink}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    sx={{
+                                        borderRadius: "8px",
+                                        "&:hover": {
+                                            backgroundColor: "inherit",
+                                            opacity: 0.9,
+                                            color: "white",
+                                        },
+                                    }}
+                                >
+                                    Open VSX (Cursor)
+                                </Button>
+                                <Button
+                                    variant="outlined"
+                                    color="primary"
+                                    startIcon={<GitHubIcon />}
+                                    href={featuredExtension.githubLink}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    sx={{ borderRadius: "8px" }}
+                                >
+                                    GitHub
+                                </Button>
+                            </Stack>
+                        </Paper>
+                    </motion.div>
+
                     <Grid container spacing={4}>
                         <AnimatePresence mode="wait">
                             {projects
@@ -259,7 +462,7 @@ const Projects = () => {
                                                                         m: 0.5,
                                                                     }}
                                                                 />
-                                                            )
+                                                            ),
                                                         )}
                                                     </Box>
                                                 </Box>
