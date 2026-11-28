@@ -35,7 +35,7 @@ const experiences: Experience[] = [
         company: "Amagi",
         websiteLink: "https://www.amagi.com/",
         location: "Bengaluru, Karnataka",
-        period: "November 2025 - September 2026",
+        period: "December 2025 - September 2026",
         achievements: [
             "Building the UI and Backend-for-Frontend (BFF) layer for Amagi CLOUDPORT, the flagship product.",
             "Collaborating with UX and Backend teams to design and deliver new features.",
@@ -62,7 +62,7 @@ const experiences: Experience[] = [
         company: "Betsol",
         websiteLink: "https://betsol.com",
         location: "Bengaluru, Karnataka",
-        period: "July 2022 - March 2024",
+        period: "July 2022 - February 2024",
         achievements: [
             "Engineered and delivered comprehensive Windows backup and restore desktop application UI using React.js and Material-UI.",
             "Architected and deployed Key Wrapping security framework for JWT access token management.",

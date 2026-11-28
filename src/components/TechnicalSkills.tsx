@@ -21,7 +21,7 @@ const skills: Skill[] = [
     },
     {
         category: "Frontend",
-        items: ["React.js", "Redux", "HTML5", "CSS3", "Material-UI"],
+        items: ["React.js", "Redux", "RxJS", "HTML5", "CSS3", "Material-UI"],
     },
     {
         category: "Backend",
@@ -30,6 +30,7 @@ const skills: Skill[] = [
             "Express.js",
             "FastAPI",
             "REST APIs",
+            "WebSockets",
             "Microservices Architecture",
         ],
     },
@@ -50,7 +51,15 @@ const skills: Skill[] = [
     },
     {
         category: "Tools & Integration",
-        items: ["Git", "RabbitMQ", "JWT Authentication", "Auth0", "ServiceNow"],
+        items: [
+            "Git",
+            "RabbitMQ",
+            "Pub/Sub",
+            "Centrifugo",
+            "JWT Authentication",
+            "Auth0",
+            "ServiceNow",
+        ],
     },
 ];
 
